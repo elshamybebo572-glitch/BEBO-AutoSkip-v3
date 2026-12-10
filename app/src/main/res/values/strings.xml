@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BEBO AutoSkip</string>
+    <string name="brand_name">BEBO Electronics</string>
+    <string name="enter_app">الدخول إلى التطبيق</string>
+    <string name="skip_tutorial">تخطي</string>
+    <string name="next_step">التالي</string>
+    <string name="start_now">ابدأ الآن</string>
+    <string name="live_active">الخدمة نشطة في الخلفية (LIVE)</string>
+    <string name="live_inactive">الخدمة متوقفة — يرجى تفعيل إمكانية الوصول</string>
+    <string name="skipped_counter_title">إجمالي الإعلانات والنوافذ المتخطاة</string>
+    <string name="reset_counter">تصفير العداد</string>
+    <string name="apply_all_apps">تطبيق على جميع التطبيقات</string>
+    <string name="apply_all_apps_desc">تطبيق التخطي التلقائي والنصوص المخصصة وقواعد الموسوعة الذكية على كافة التطبيقات والألعاب فوراً</string>
+    <string name="skip_delay_title">سرعة الضغط (التأخير الزمني)</string>
+    <string name="floating_bubble_title">الزر العائم فوق التطبيقات</string>
+    <string name="floating_bubble_desc">أيقونة BEBO العائمة للتحكم السريع أثناء اللعب والتصفح</string>
+    <string name="custom_texts_title">قائمة النصوص المخصصة</string>
+    <string name="custom_texts_hint">اكتب كلمات مفصولة بفاصلة مثل: تخطي, Skip, إغلاق, Close</string>
+    <string name="gesture_icons_title">الأزرار المصورة في الزوايا العلوية</string>
+    <string name="gesture_icons_desc">التعرف على أيقونات &gt;&gt; و &lt;&lt; و X والضغط بالإحداثيات الحقيقية</string>
+    <string name="smart_encyclopedia_title">الموسوعة الذكية لإعلانات التواصل والتطبيقات</string>
+    <string name="enable_all">تفعيل الكل</string>
+    <string name="disable_all">إيقاف الكل</string>
+    <string name="plat_youtube">1. يوتيوب (YouTube)</string>
+    <string name="plat_meta">2. فيسبوك وإنستغرام (Facebook &amp; Instagram)</string>
+    <string name="plat_tiktok">3. تيك توك (TikTok)</string>
+    <string name="plat_snap_x">4. سناب شات ومنصة X (Snapchat &amp; X)</string>
+    <string name="plat_ads_sdks">5. إعلانات التطبيقات والألعاب (AdMob / Unity / AppLovin / IronSource)</string>
+    <string name="plat_popups">6. نوافذ الموافقة وملفات الارتباط (Popups &amp; Cookies)</string>
+    <string name="settings_title">الإعدادات والأذونات</string>
+    <string name="language_label">لغة التطبيق / Language</string>
+    <string name="perm_accessibility">إذن إمكانية الوصول (Accessibility)</string>
+    <string name="perm_overlay">إذن الظهور فوق التطبيقات (Overlay)</string>
+    <string name="perm_battery">استثناء تحسين البطارية (Battery Optimization)</string>
+    <string name="on_label">ON</string>
+    <string name="off_label">OFF</string>
+    <string name="accessibility_service_description">خدمة BEBO AutoSkip للتعرف التلقائي على أزرار تخطي الإعلانات والنوافذ المنبثقة والضغط عليها بذكاء.</string>
+    <string name="ob_1_title">مرحباً بك في BEBO AutoSkip</string>
+    <string name="ob_1_desc">محرك ذكي متزامن لتخطي إعلانات الفيديو والتطبيقات والألعاب والنوافذ المنبثقة تلقائياً.</string>
+    <string name="ob_2_title">تطبيق على جميع التطبيقات</string>
+    <string name="ob_2_desc">عند تفعيل (Apply to All Apps) يتم تعميم التخطي والنصوص المخصصة وقواعد الموسوعة الذكية على كافة التطبيقات والألعاب فوراً.</string>
+    <string name="ob_3_title">الضغط بالإحداثيات والزر العائم</string>
+    <string name="ob_3_desc">يدعم الضغط على الأيقونات المصورة (&gt;&gt; ، &lt;&lt; ، X) مع شريط سرعة من 0.5 إلى 5.0 ثوانٍ وزر عائم للتحكم السريع.</string>
+</resources>

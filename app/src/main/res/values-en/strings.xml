@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BEBO AutoSkip</string>
+    <string name="brand_name">BEBO Electronics</string>
+    <string name="enter_app">Enter App</string>
+    <string name="skip_tutorial">Skip</string>
+    <string name="next_step">Next</string>
+    <string name="start_now">Get Started</string>
+    <string name="live_active">Service Active in Background (LIVE)</string>
+    <string name="live_inactive">Service Inactive — Enable Accessibility</string>
+    <string name="skipped_counter_title">Total Skipped Ads &amp; Popups</string>
+    <string name="reset_counter">Reset</string>
+    <string name="apply_all_apps">Apply to All Apps</string>
+    <string name="apply_all_apps_desc">Immediately apply auto-skip, custom texts, and Smart Encyclopedia rules across all installed apps and games</string>
+    <string name="skip_delay_title">Tap Delay Speed</string>
+    <string name="floating_bubble_title">Floating Bubble Over Apps</string>
+    <string name="floating_bubble_desc">Floating BEBO icon for quick control while gaming or browsing</string>
+    <string name="custom_texts_title">Custom Trigger Texts</string>
+    <string name="custom_texts_hint">Enter comma-separated words e.g.: Skip, Close, Allow, Skip Ad</string>
+    <string name="gesture_icons_title">Top-Corner Icon Buttons</string>
+    <string name="gesture_icons_desc">Detect &gt;&gt;, &lt;&lt;, and X icons and tap using real screen gestures</string>
+    <string name="smart_encyclopedia_title">Smart Ad Encyclopedia</string>
+    <string name="enable_all">Enable All</string>
+    <string name="disable_all">Disable All</string>
+    <string name="plat_youtube">1. YouTube</string>
+    <string name="plat_meta">2. Facebook &amp; Instagram</string>
+    <string name="plat_tiktok">3. TikTok</string>
+    <string name="plat_snap_x">4. Snapchat &amp; X</string>
+    <string name="plat_ads_sdks">5. App &amp; Game Ads (AdMob / Unity / AppLovin / IronSource)</string>
+    <string name="plat_popups">6. Consent Popups &amp; Cookies</string>
+    <string name="settings_title">Settings &amp; Permissions</string>
+    <string name="language_label">App Language / اللغة</string>
+    <string name="perm_accessibility">Accessibility Service</string>
+    <string name="perm_overlay">Display Over Other Apps (Overlay)</string>
+    <string name="perm_battery">Ignore Battery Optimization</string>
+    <string name="on_label">ON</string>
+    <string name="off_label">OFF</string>
+    <string name="accessibility_service_description">BEBO AutoSkip accessibility service automatically detects and taps ad skip buttons and popups.</string>
+    <string name="ob_1_title">Welcome to BEBO AutoSkip</string>
+    <string name="ob_1_desc">Simultaneous engine to automatically skip video, app, game ads, and popups.</string>
+    <string name="ob_2_title">Apply to All Apps</string>
+    <string name="ob_2_desc">Enabling Apply to All Apps immediately enforces skip rules, custom texts, and encyclopedia presets across all apps and games.</string>
+    <string name="ob_3_title">Gesture Taps &amp; Floating Bubble</string>
+    <string name="ob_3_desc">Supports corner icon gestures (&gt;&gt;, &lt;&lt;, X), 0.5s–5.0s tap delay slider, and a floating control bubble.</string>
+</resources>

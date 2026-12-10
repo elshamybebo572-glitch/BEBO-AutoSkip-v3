@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black_pure">#08080A</color>
+    <color name="dark_bg">#0D0E12</color>
+    <color name="card_bg">#16171C</color>
+    <color name="gold_primary">#D4AF37</color>
+    <color name="gold_light">#F5D77F</color>
+    <color name="gold_dark">#9E781B</color>
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="green_active">#22C55E</color>
+    <color name="red_alert">#EF4444</color>
+    <color name="toggle_off">#2E3038</color>
+</resources>
